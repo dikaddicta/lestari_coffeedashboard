@@ -16,26 +16,35 @@
 <body><main>
 <div class="eyebrow">Lestari Coffee</div>
 <h1>Kebijakan Privasi</h1>
-<p class="muted">Berlaku untuk aplikasi Android Lestari Coffee dan dashboard web Lestari Coffee. Terakhir diperbarui: 19 Desember 2026.</p>
+<p class="muted">Berlaku untuk aplikasi Android Lestari Coffee dan dashboard web Lestari Coffee. Terakhir diperbarui: 20 Desember 2026.</p>
 
 <h2>Ringkasan</h2>
-<p>Lestari Coffee adalah aplikasi seduh kopi gratis. Kami tidak menampilkan iklan, tidak memakai analytics atau pelacak, dan tidak menjual atau membagikan data Anda kepada pihak mana pun.</p>
+<p>Lestari Coffee adalah aplikasi seduh kopi gratis. Kami tidak menampilkan iklan, tidak memakai analytics atau pelacak, dan tidak menjual atau membagikan data Anda kepada pihak mana pun untuk tujuan pemasaran.</p>
 
 <h2>Data yang kami kumpulkan</h2>
 <ul>
-  <li><b>Data akun Google</b> saat Anda masuk: nama, alamat email, foto profil, dan ID akun Google. Data ini dipakai hanya untuk membuat akun Anda dan menghitung jumlah total pengguna.</li>
-  <li><b>Data seduh</b> (stok biji, log seduh, skor QA, resep): disimpan di perangkat Anda. Data ini hanya dikirim ke server bila Anda sendiri memakai fitur sinkronisasi atau cadangan.</li>
-  <li><b>Izin perangkat</b> seperti kamera (memindai QR resep) dan notifikasi (timer dan pengingat stok) hanya dipakai di perangkat dan tidak dikirim ke server.</li>
+  <li><b>Data akun Google</b> saat Anda masuk: nama, alamat email, dan ID akun. Dipakai untuk membuat akun, menyinkronkan data Anda, dan menghitung jumlah total pengguna.</li>
+  <li><b>Profil komunitas</b> yang Anda isi sendiri: nama tampilan, peran, julukan, jumlah badge, kode teman, dan foto profil. Profil ini terlihat oleh pengguna lain yang masuk.</li>
+  <li><b>Konten yang Anda buat</b>: pesan, foto, stiker, dan resep yang Anda kirim ke teman; kabar (status dan foto) yang Anda terbitkan, beserta suka. Pesan dan foto chat hanya bisa dibuka oleh Anda dan penerimanya. Kabar terlihat oleh semua pengguna yang masuk.</li>
+  <li><b>Data seduh</b> (stok biji, catatan seduh, skor rasa): disimpan di perangkat dan dicadangkan ke akun Anda agar sama di semua perangkat. Resep yang Anda pilih untuk dibagikan ke komunitas ditinjau dulu sebelum tampil.</li>
+  <li><b>Token notifikasi</b> perangkat, dipakai hanya untuk mengirim pemberitahuan pesan baru.</li>
+  <li><b>Laporan</b> yang Anda kirim tentang pengguna, pesan, atau kabar, untuk ditinjau tim Lestari.</li>
+  <li><b>Izin perangkat</b>: kamera (foto, QR resep, pindai label), galeri foto, dan notifikasi. Pindai label diproses sepenuhnya di perangkat.</li>
 </ul>
 
 <h2>Penyimpanan dan keamanan</h2>
-<p>Data akun disimpan di layanan Supabase dengan koneksi terenkripsi (HTTPS) dan aturan akses per pengguna. Proses masuk ditangani oleh Google, dan kami tidak pernah menerima kata sandi Google Anda.</p>
+<p>Data disimpan di layanan Supabase dengan koneksi terenkripsi (HTTPS) dan aturan akses per pengguna: Anda hanya bisa membaca dan mengubah data yang memang menjadi hak Anda. Proses masuk ditangani oleh Google, dan kami tidak pernah menerima kata sandi Google Anda.</p>
 
 <h2>Pihak ketiga</h2>
-<p>Kami memakai Google Sign-In untuk proses masuk dan Supabase untuk menyimpan akun. Penggunaan data oleh keduanya diatur oleh kebijakan privasi masing-masing. Penggunaan informasi yang diterima dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use.</p>
+<p>Kami memakai Google Sign-In untuk proses masuk, Supabase untuk menyimpan data, dan Firebase Cloud Messaging untuk mengirim notifikasi. Penggunaan data oleh layanan tersebut diatur oleh kebijakan privasi masing-masing. Penggunaan informasi yang diterima dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use.</p>
 
-<h2>Hak Anda</h2>
-<p>Anda dapat keluar kapan saja dari menu Lainnya. Untuk menghapus akun beserta datanya di server, kirim email ke alamat di bawah. Permintaan akan diproses paling lambat 30 hari. Data yang tersimpan di perangkat terhapus saat aplikasi dihapus.</p>
+<h2>Keamanan komunitas</h2>
+<p>Anda bisa memblokir dan melaporkan pengguna, pesan, atau kabar. Kabar yang dilaporkan beberapa pengguna disembunyikan otomatis sambil ditinjau. Konten yang melanggar (spam, pelecehan, penipuan, konten tidak pantas) dapat dihapus dan akun pelaku dapat dinonaktifkan.</p>
+
+<h2 id="hapus-akun">Menghapus akun dan data</h2>
+<p><b>Dari aplikasi:</b> buka <b>Lainnya → Hapus akun</b>, lalu ketik HAPUS untuk konfirmasi. Akun dan seluruh data terkait langsung dihapus dari server: profil, foto profil, pertemanan, pesan dan foto chat, kabar dan suka, catatan cloud, token notifikasi, serta resep yang pernah dibagikan dari aplikasi. Data di perangkat ikut dibersihkan.</p>
+<p><b>Tanpa aplikasi:</b> kirim email dari alamat akun Google Anda ke alamat di bawah dengan judul "Hapus akun Lestari". Permintaan diproses paling lambat 30 hari.</p>
+<p>Laporan yang Anda kirim tentang pengguna lain ikut terhapus. Salinan cadangan sistem di penyedia layanan terhapus mengikuti siklus cadangan mereka.</p>
 
 <h2>Anak-anak</h2>
 <p>Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun.</p>
